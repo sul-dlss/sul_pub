@@ -11,13 +11,13 @@ SULPUB_ID:
 CAP:
   LOG: log/cap.log
   PROFILE_ID_REWRITE_LOG: log/cap_profile_id_rewrite.log
-  TOKEN_PATH: /oauth/token
-  TOKEN_URI: https://authz.stanford.edu
-  TOKEN_USER: sul
-  TOKEN_PASS: something
-  AUTHORSHIP_API_PATH: /cap-api/api/cap/v1/authors
+  TOKEN_PATH: /oauth2/token
+  AUTHORSHIP_API_PATH: /cap/v1/authors
   AUTHORSHIP_API_PORT: 443
-  AUTHORSHIP_API_URI: https://cap-u03.stanford.edu
+  TOKEN_URI: https://authz-uat.med.stanford.edu # overidden in shared_configs for prod
+  AUTHORSHIP_API_URI: https://api-uat.med.stanford.edu # overidden in shared_configs for prod
+  TOKEN_USER: sul # set from vault/puppet
+  TOKEN_PASS: something # set from vault/puppet
   HARVEST_ON_CHANGE: true
   cap_profile_id_for_check: 45761 # (kcasciotti) used by CAP health check,
                                   # if person leaves Stanford, will get 404 for check, then change this
