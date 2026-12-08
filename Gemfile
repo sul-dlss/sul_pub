@@ -27,7 +27,9 @@ gem 'oauth2'
 gem 'okcomputer' # for monitoring
 gem 'paper_trail'
 gem 'parallel'
-gem 'pg'
+# Temporary pin until the sul-suri-prod upgrade is complete. See https://github.com/sul-dlss/operations-tasks/issues/4637
+# Once the server upgrade is complete, remove the pin, bundle install and test deploys to all servers.
+gem 'pg', '<= 1.7.0' # pinned on Dec 8, 2026.
 gem 'pry' # make it possible to use pry for IRB
 gem 'rails', '~> 8.1.0'
 gem 'rake'
